@@ -11,7 +11,7 @@ export interface Project {
 export interface SkillCategory {
   icon: React.ReactNode;
   title: string;
-  skills: string[];
+  skills: { name: string; icon: string }[];
   color: 'pink' | 'yellow' | 'green';
   delay: string;
 }

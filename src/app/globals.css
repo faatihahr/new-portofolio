@@ -25,20 +25,42 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
-/* Global page gradient: orange -> pink -> green. Applied to html/body so
-   sections blend seamlessly without visible seams between them. */
+/* Reset global background */
 html, body, #__next {
   height: 100%;
-  background: linear-gradient(135deg,
-    rgb(223, 105, 21) 0%,   /* warm orange */
-    rgb(236, 163, 182) 25%,  /* pink starts earlier */
-    rgb(247, 184, 201) 50%,  /* more pink */
-    rgb(236, 163, 182) 75%,  /* pink continues */
-    rgb(15, 78, 41) 100%  /* green */
+  background: transparent; /* Make transparent so section gradients show */
+}
+
+/* Hero Section: Orange to Pink gradient */
+#hero {
+  background: linear-gradient(180deg,
+    rgb(255, 180, 100) 0%,   /* softer orange */
+    rgb(245, 190, 200) 50%,  /* much softer pink */
+    rgb(250, 210, 220) 100%  /* very soft pink */
   );
-  background-attachment: fixed;
   background-size: cover;
   background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* About Section: Pink to Green gradient */
+#about {
+  background: linear-gradient(180deg,
+    rgb(250, 210, 220) 0%,   /* very soft pink (sama dengan hero) */
+    rgb(245, 190, 200) 25%,  /* much softer pink (sama dengan hero) */
+    rgb(25, 95, 55) 100%     /* soft dark green */
+  );
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+}
+
+/* Other Sections: Continue from green */
+#skills, #contact {
+  background: rgb(25, 95, 55); /* Soft dark green (sama dengan about) */
+  background-size: cover;
+  background-repeat: no-repeat;
+  min-height: 100vh;
 }
 
 /* Utility class to make component/section backgrounds transparent so

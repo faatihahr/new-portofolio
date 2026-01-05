@@ -1,9 +1,9 @@
 import React from 'react';
-import { Mail, Github, Linkedin } from 'lucide-react';
+import { Mail, Github, Linkedin, FileText } from 'lucide-react';
 import FloatingDecoration from './FloatingDecoration';
 
 const AboutSection: React.FC = () => (
-  <div id="about" className="section-transparent min-h-screen text-white pt-16 px-6 md:px-12 overflow-hidden relative">
+  <div id="about" className="min-h-screen text-white pt-16 px-6 md:px-12 overflow-hidden relative">
     <FloatingDecoration className="absolute top-1/4 left-10 w-3 h-3 bg-pink-300 rounded-full" />
     <FloatingDecoration className="absolute top-1/3 right-20 w-2 h-2 bg-yellow-300 rounded-full" delay={0.5} />
     <FloatingDecoration className="absolute bottom-1/4 left-1/3 w-4 h-4 bg-blue-300 rounded-full" delay={1} />
@@ -18,16 +18,17 @@ const AboutSection: React.FC = () => (
         <span className="text-3xl ml-4 animate-fadeInUp delay-200">(Wait, who?)</span>
       </h2>
 
-      <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-start">
-        <div className="bg-white p-4 rounded-lg animate-slideInLeft shadow-2xl hover:shadow-pink-500/50 transition-shadow duration-300">
+      <div className="flex flex-col lg:flex-row gap-12 items-stretch">
+        <div className="animate-slideInLeft flex-shrink-0">
           <img 
-            src="/images/me.jpg" 
+            src="/images/me2.png" 
             alt="Profile" 
-            className="w-full rounded hover:scale-105 transition-transform duration-500"
+            className="w-full h-full rounded hover:scale-105 transition-transform duration-500 object-cover"
+            style={{ minHeight: '300px' }}
           />
         </div>
 
-        <div className="space-y-6 text-gray-200 animate-slideInRight font-belgiano">
+        <div className="space-y-6 text-gray-200 animate-slideInRight font-belgiano flex-grow">
           <p className="text-lg leading-relaxed hover:text-white transition-colors text-justify">
             I'm a Jakarta-based fullstack developer who creates web applications that are both functional and visually appealing.
           </p>
@@ -47,6 +48,9 @@ const AboutSection: React.FC = () => (
             </a>
             <a href="mailto:fahraaraa@gmail.com" className="p-3 bg-white rounded-full text-green-800 hover:scale-125 hover:rotate-12 transition-all duration-300 shadow-lg hover:shadow-pink-500/50">
               <Mail size={24} />
+            </a>
+            <a href="/cv.pdf" target="_blank" rel="noopener noreferrer" className="px-4 py-2 bg-white rounded-full text-green-800 hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-pink-500/50 flex items-center text-sm font-bold">
+              View My CV
             </a>
           </div>
         </div>

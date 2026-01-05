@@ -9,12 +9,13 @@ const SkillCard: React.FC<SkillCardProps> = ({ icon, title, skills, delay, color
     <h3 className="text-4xl font-bold mb-4 font-natural-charcoal">{title}</h3>
     <div className="space-y-3">
       {skills.map((skill, index) => (
-        <div key={skill} className="flex items-center gap-2">
-          <div 
-            className={`w-2 h-2 bg-${color}-300 rounded-full animate-pulse-slow`}
-            style={{ animationDelay: `${index * 0.2}s` }}
-          ></div>
-          <span>{skill}</span>
+        <div key={skill.name} className="flex items-center gap-2">
+          <img 
+            src={skill.icon} 
+            alt={skill.name}
+            className="w-5 h-5 mr-2"
+          />
+          <span>{skill.name}</span>
         </div>
       ))}
     </div>

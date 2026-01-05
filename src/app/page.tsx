@@ -6,6 +6,7 @@ import AboutSection from '@/components/AboutSection';
 import SkillsSection from '@/components/SkillsSection';
 import ContactSection from '@/components/ContactSection';
 import ProjectModal from '@/components/ProjectModal';
+import ScrollToTopButton from '@/components/ScrollToTopButton';
 
 export default function Home() {
   const [activeFilter, setActiveFilter] = useState<string>('all');
@@ -132,6 +133,8 @@ export default function Home() {
         isOpen={isModalOpen}
         onClose={handleCloseModal}
       />
+
+      <ScrollToTopButton />
     </div>
   );
 }

@@ -7,13 +7,13 @@ const FilterButton: React.FC<FilterButtonProps> = ({
   children, 
   variant = 'filled' 
 }) => {
-  const baseClasses = "px-4 py-2 md:px-6 md:py-3 rounded-full font-medium text-sm md:text-base transition-all duration-300 transform hover:scale-105 cursor-pointer";
+  const baseClasses = "px-6 py-3 md:px-8 md:py-4 rounded-full font-medium text-2xl md:text-3xl transition-all duration-300 transform hover:scale-105 cursor-pointer min-w-[120px] md:min-w-[140px] text-center font-natural-charcoal tracking-wider";
   const variantClasses = {
     filled: active 
-      ? 'bg-orange-500 text-white shadow-lg' 
+      ? 'bg-transparent text-orange-500 border-2 border-orange-500 shadow-none' 
       : 'bg-orange-400 text-white hover:bg-orange-500',
     outlined: active 
-      ? 'bg-orange-500 text-white shadow-lg' 
+      ? 'bg-transparent text-orange-500 border-2 border-orange-500 shadow-none' 
       : 'bg-orange-300 text-white hover:bg-orange-400'
   };
 
