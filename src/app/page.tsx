@@ -91,6 +91,14 @@ export default function Home() {
       image: '/images/blog.png',
       description: 'A simple REST API for managing blog posts built with Express.js and TypeScript. This API allows you to perform basic CRUD operations on blog posts, including retrieving all posts, creating new posts, and deleting existing posts.',
       githubUrl: 'https://github.com/faatihahr/Simple-Rest-API-'
+    },
+    {
+      id: 9,
+      title: 'Slink',
+      category: 'backend',
+      image: '/images/slink.png',
+      description: 'Slink is a modern URL shortener platform developed with Go (GORM) and Next.js. It allows users to shorten long URLs into short, easy-to-share links, complete with analytics and QR code generation features.',
+      githubUrl: 'https://github.com/faatihahr/Slink'
     }
   ];
 

@@ -31,7 +31,8 @@ const SkillsSection: React.FC = () => {
 				{ name: 'MySQL', icon: '/icons/mysql.png' },
 				{ name: 'MongoDB', icon: '/icons/mongodb.png' },
 				{ name: 'RESTful APIs', icon: '/icons/restapi.png' },
-				{ name: 'Laravel', icon: '/icons/laravel.png' }
+				{ name: 'Laravel', icon: '/icons/laravel.png' },
+				{ name: 'Go', icon: '/icons/go.png' }
 			],
 			color: 'yellow',
 			delay: '300'
@@ -42,7 +43,8 @@ const SkillsSection: React.FC = () => {
 			skills: [
 				{ name: 'Git', icon: '/icons/git.png' },
 				{ name: 'GitHub', icon: '/icons/github.png' },
-				{ name: 'Vercel', icon: '/icons/vercel.png' }
+				{ name: 'Vercel', icon: '/icons/vercel.png' },
+				{ name: 'Docker', icon: '/icons/docker.png' },
 			],
 			color: 'green',
 			delay: '400'
